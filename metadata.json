@@ -1,0 +1,6 @@
+{
+  "name": "Binaural & Hemi-Sync Tone Generator",
+  "description": "A refined, minimalist web synthesizer generating independent custom frequencies for left and right channels to invoke precise hemispheric integration, brainwave entrainment states, and background sonic ambiance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

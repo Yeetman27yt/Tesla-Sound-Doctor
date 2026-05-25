@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom continuous breathing pulse animation */
+@keyframes atmosphericPulse {
+  0%, 100% {
+    opacity: 0.15;
+    transform: scale(1.0) translate(0, 0);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(1.12) translate(10px, -20px);
+  }
+}
+
+.aurora-glow {
+  animation: atmosphericPulse 12s ease-in-out infinite;
+  filter: blur(140px);
+}
+
